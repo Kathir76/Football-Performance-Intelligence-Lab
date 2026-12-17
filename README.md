@@ -45,9 +45,14 @@ StatsBomb Open Data, Python, Pandas and Matplotlib.
 
 ## Visualizations
 
-Charts are available in:
+### 1. Match Performance
+![Match Performance](data/exports/match_performance.png)
 
-data/exports/
+### 2. Passing Accuracy
+![Passing Accuracy](data/exports/passing_accuracy.png)
+
+### 3. Shot Outcomes
+![Shot Outcomes](data/exports/shot_outcomes.png)
 
 ## Project Status
 
