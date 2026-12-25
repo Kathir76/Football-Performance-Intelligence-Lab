@@ -1,0 +1,27 @@
+team.name,player.name,Total_Events,Total_Passes,Completed_Passes,Passing_Accuracy,Total_Shots,Goals,Total_xG,Shots_On_Target,Shot_Accuracy,Total_Events_Rank,Passing_Accuracy_Rank,Total_Shots_Rank,Total_xG_Rank
+Real Madrid,Toni Kroos,279,82,74,90.24,2.0,0.0,0.068,0.0,0.0,1,2,3,8
+Barcelona,Ivan Rakitić,249,73,71,97.26,0.0,0.0,0.0,0.0,0.0,1,1,6,6
+Real Madrid,Carlos Henrique Casimiro,249,67,56,83.58,4.0,0.0,0.241,1.0,25.0,2,7,1,1
+Barcelona,Clément Lenglet,247,76,71,93.42,0.0,0.0,0.0,0.0,0.0,2,3,6,6
+Barcelona,Frenkie de Jong,238,71,64,90.14,1.0,0.0,0.071,1.0,100.0,3,4,4,4
+Real Madrid,Ferland Mendy,209,64,51,79.69,0.0,0.0,0.0,0.0,0.0,3,12,9,9
+Barcelona,Sergi Roberto Carnicer,201,61,54,88.52,0.0,0.0,0.0,0.0,0.0,4,6,6,6
+Barcelona,Lionel Andrés Messi Cuccittini,201,49,41,83.67,2.0,0.0,0.15,0.0,0.0,4,10,2,3
+Real Madrid,Daniel Carvajal Ramos,197,69,62,89.86,1.0,0.0,0.104,0.0,0.0,4,3,7,5
+Barcelona,Jordi Alba Ramos,190,61,48,78.69,2.0,0.0,0.285,0.0,0.0,6,11,2,1
+Real Madrid,Karim Benzema,186,49,40,81.63,2.0,0.0,0.132,1.0,50.0,5,10,3,2
+Real Madrid,Francisco Román Alarcón Suárez,180,43,35,81.4,0.0,0.0,0.0,0.0,0.0,6,11,9,9
+Real Madrid,Gareth Frank Bale,178,45,34,75.56,2.0,0.0,0.111,0.0,0.0,7,13,3,4
+Barcelona,Antoine Griezmann,169,37,32,86.49,1.0,0.0,0.046,0.0,0.0,7,8,4,5
+Barcelona,Gerard Piqué Bernabéu,160,47,41,87.23,0.0,0.0,0.0,0.0,0.0,8,7,6,6
+Real Madrid,Federico Santiago Valverde Dipetta,151,46,39,84.78,3.0,0.0,0.076,1.0,33.33,8,5,2,7
+Barcelona,Luis Alberto Suárez Díaz,142,31,22,70.97,3.0,0.0,0.167,0.0,0.0,9,12,1,2
+Barcelona,Marc-André ter Stegen,142,52,44,84.62,0.0,0.0,0.0,0.0,0.0,9,9,6,6
+Barcelona,Nélson Cabral Semedo,116,28,25,89.29,0.0,0.0,0.0,0.0,0.0,11,5,6,6
+Real Madrid,Sergio Ramos García,116,39,32,82.05,1.0,0.0,0.12,0.0,0.0,9,9,7,3
+Real Madrid,Raphaël Varane,108,31,26,83.87,2.0,0.0,0.103,0.0,0.0,10,6,3,6
+Barcelona,Arturo Erasmo Vidal Pardo,85,18,17,94.44,0.0,0.0,0.0,0.0,0.0,12,2,6,6
+Real Madrid,Luka Modrić,55,17,17,100.0,0.0,0.0,0.0,0.0,0.0,11,1,9,9
+Real Madrid,Thibaut Courtois,46,17,14,82.35,0.0,0.0,0.0,0.0,0.0,12,8,9,9
+Real Madrid,Rodrygo Silva de Goes,31,7,6,85.71,0.0,0.0,0.0,0.0,0.0,13,4,9,9
+Barcelona,Anssumane Fati,22,5,3,60.0,0.0,0.0,0.0,0.0,0.0,13,13,6,6
