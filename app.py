@@ -1,6 +1,7 @@
 
 import streamlit as st
 import pandas as pd
+import sqlite3
 
 # ---------------------------------------
 # 1. PAGE CONFIGURATION
@@ -16,9 +17,24 @@ st.set_page_config(
 # 2. LOAD PROCESSED DATASETS
 # ---------------------------------------
 
-match_data = pd.read_csv("data/processed/match_summary.csv")
-event_data = pd.read_csv("data/processed/event_summary.csv")
-passing_data = pd.read_csv("data/processed/passing_accuracy.csv")
+# Connect to SQLite database
+conn = sqlite3.connect("database/football_analytics.db")
+
+# Load datasets from SQLite
+match_data = pd.read_sql_query(
+    "SELECT * FROM match_summary", conn
+)
+
+event_data = pd.read_sql_query(
+    'SELECT * FROM event_summary', conn
+)
+
+passing_data = pd.read_sql_query(
+    "SELECT * FROM passing_accuracy", conn
+)
+
+# Close database connection
+conn.close()
 
 # ---------------------------------------
 # 3. SIDEBAR NAVIGATION
