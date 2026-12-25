@@ -35,3 +35,4 @@ summary["Passing_Accuracy"] = (
 print("\nPASSING ACCURACY ANALYSIS")
 print("=========================")
 print(summary.to_string(index=False))
+summary.to_csv("data/processed/passing_accuracy.csv", index=False)
