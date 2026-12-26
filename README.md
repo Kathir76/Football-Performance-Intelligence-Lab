@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="Football%20Performance%20Intelligence%20Lab.png"
+       alt="Football Performance Intelligence Lab"
+       width="100%">
+</p>
 # ⚽ Football Performance Intelligence Lab
 
 **An End-to-End Football Analytics and Performance Intelligence Platform**
