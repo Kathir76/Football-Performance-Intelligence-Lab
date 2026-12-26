@@ -1,0 +1,27 @@
+Team,Player,Minute,Period,X,Y,xG,Shot_Type,Body_Part,Outcome,Goal,Shot_Quality
+Real Madrid,Karim Benzema,9,1,103.1,33.2,0.106179,Open Play,Left Foot,Saved,0,Medium Quality
+Real Madrid,Carlos Henrique Casimiro,16,1,90.6,39.7,0.023925321,Open Play,Right Foot,Blocked,0,Low Quality
+Real Madrid,Carlos Henrique Casimiro,16,1,116.2,35.1,0.18626465,Open Play,Head,Blocked,0,Medium Quality
+Real Madrid,Raphaël Varane,16,1,110.6,40.3,0.05886149,Open Play,Head,Blocked,0,Low Quality
+Real Madrid,Carlos Henrique Casimiro,18,1,103.4,55.4,0.01970135,Open Play,Right Foot,Blocked,0,Low Quality
+Real Madrid,Sergio Ramos García,23,1,112.2,32.5,0.12015545,Open Play,Right Foot,Off T,0,Medium Quality
+Real Madrid,Carlos Henrique Casimiro,25,1,87.6,28.8,0.0111616785,Open Play,Right Foot,Saved,0,Low Quality
+Real Madrid,Raphaël Varane,25,1,108.9,43.1,0.043922674,Open Play,Head,Off T,0,Low Quality
+Barcelona,Lionel Andrés Messi Cuccittini,29,1,103.7,41.1,0.121690474,Open Play,Left Foot,Blocked,0,Medium Quality
+Real Madrid,Federico Santiago Valverde Dipetta,30,1,90.1,34.5,0.015622713,Open Play,Right Foot,Off T,0,Low Quality
+Barcelona,Jordi Alba Ramos,32,1,104.8,23.6,0.022627275,Open Play,Right Foot,Blocked,0,Low Quality
+Real Madrid,Toni Kroos,36,1,93.8,36.5,0.0332695,Open Play,Right Foot,Off T,0,Low Quality
+Real Madrid,Gareth Frank Bale,38,1,99.7,21.7,0.010727459,Open Play,Left Foot,Blocked,0,Low Quality
+Barcelona,Jordi Alba Ramos,40,1,110.3,33.2,0.26238745,Open Play,Left Foot,Off T,0,Medium Quality
+Real Madrid,Federico Santiago Valverde Dipetta,43,1,97.2,46.0,0.028969446,Open Play,Right Foot,Saved,0,Low Quality
+Real Madrid,Federico Santiago Valverde Dipetta,53,2,91.9,44.0,0.031005966,Open Play,Right Foot,Blocked,0,Low Quality
+Real Madrid,Toni Kroos,61,2,94.8,39.8,0.034362283,Open Play,Left Foot,Blocked,0,Low Quality
+Barcelona,Antoine Griezmann,63,2,111.7,53.9,0.046153806,Open Play,Right Foot,Blocked,0,Low Quality
+Real Madrid,Karim Benzema,64,2,116.8,29.0,0.026259908,Open Play,Head,Post,0,Low Quality
+Barcelona,Lionel Andrés Messi Cuccittini,66,2,88.2,34.3,0.028623912,Free Kick,Left Foot,Blocked,0,Low Quality
+Real Madrid,Gareth Frank Bale,67,2,108.9,27.8,0.09983573,Open Play,Left Foot,Off T,0,Low Quality
+Barcelona,Frenkie de Jong,71,2,100.6,51.6,0.07146972,Open Play,Right Foot,Saved,0,Low Quality
+Barcelona,Luis Alberto Suárez Díaz,73,2,109.0,26.1,0.07043945,Open Play,Right Foot,Off T,0,Low Quality
+Barcelona,Luis Alberto Suárez Díaz,86,2,113.8,47.9,0.04900777,Open Play,Head,Off T,0,Low Quality
+Barcelona,Luis Alberto Suárez Díaz,88,2,110.0,25.1,0.047525465,Open Play,Left Foot,Blocked,0,Low Quality
+Real Madrid,Daniel Carvajal Ramos,89,2,111.6,49.8,0.104067944,Open Play,Right Foot,Wayward,0,Medium Quality
